@@ -1,0 +1,20 @@
+.silo-figure {
+  width: min(100%, 380px);
+  margin: 1.75rem auto;
+}
+.silo-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+.silo-figure figcaption {
+  margin-top: .5rem;
+  font-size: .82rem;
+  line-height: 1.5;
+  color: #53606a;
+}
+.silo-figure-credit {
+  display: block;
+  margin-top: .2rem;
+}

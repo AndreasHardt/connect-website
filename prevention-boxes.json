@@ -401,6 +401,87 @@
       ]
     ]
   },
+  "fachbeitrag-silokonus-abkantung.html": {
+    "title": "Vermeidung des Schadens",
+    "introHtml": "Eine geeignete Prüfung hätte Risse vor dem Versagen erkennen können. Entscheidend wäre gewesen, aus dem Befund rechtzeitig eine sichere Maßnahme abzuleiten.",
+    "fields": [
+      [
+        "Kritischer Entscheidungspunkt",
+        "Die Abkantung vor Fertigungsfreigabe beurteilen; im Betrieb auf Risse und Leckagen reagieren."
+      ],
+      [
+        "Geeignete heutige Methode",
+        "Ausgeführte Biegegeometrie prüfen, zugängliche Biegezonen wiederkehrend auf Risse untersuchen und geschädigte Anschlüsse rechnerisch bewerten."
+      ],
+      [
+        "Erkennbarer Befund",
+        "Rissanzeigen oder eine schädigende Abkantung. Eine Rissanzeige allein ergibt noch keine Resttragfähigkeit."
+      ],
+      [
+        "Erforderliche Maßnahme",
+        "Gefahrenbereich sperren; sichere Entlastung und weitere Maßnahmen fachkundig festlegen. Beschädigte Laschen werden durch stärkere Schrauben nicht wieder tragfähig."
+      ],
+      [
+        "Grenze",
+        "Verdeckte Stellen, Beschichtungen, unbekannte Lastwechsel und ungesicherte Rechenannahmen begrenzen die Aussage. Eine Einzelprüfung liefert keine garantierte weitere Nutzungsdauer."
+      ]
+    ],
+    "position": "before-image-source"
+  },
+  "fachbeitrag-silokonus-abkantung-en.html": {
+    "title": "Preventing the failure",
+    "introHtml": "A suitable inspection could have detected cracks before failure. The decisive step would have been to act on the findings in time with a safe measure.",
+    "fields": [
+      [
+        "Critical decision point",
+        "Assess the fold before fabrication approval; respond to cracks and leaks in service."
+      ],
+      [
+        "Suitable method today",
+        "Check the as-built bend geometry, inspect accessible fold areas repeatedly for cracks and assess damaged connections by calculation."
+      ],
+      [
+        "Detectable finding",
+        "Crack indications or a damaging fold geometry. A crack indication alone does not establish residual load-bearing capacity."
+      ],
+      [
+        "Required action",
+        "Establish an exclusion zone; have competent specialists determine safe unloading and further measures. Stronger bolts do not restore the load-bearing capacity of damaged tabs."
+      ],
+      [
+        "Limitation",
+        "Hidden areas, coatings, unknown load cycles and unverified calculation assumptions limit the conclusions. A single inspection cannot guarantee a further service life."
+      ]
+    ],
+    "position": "before-image-source"
+  },
+  "fachbeitrag-silokonus-abkantung-fr.html": {
+    "title": "Prévention du dommage",
+    "introHtml": "Un contrôle approprié aurait pu détecter des fissures avant la défaillance. L’étape décisive aurait été d’en tirer à temps une mesure sûre.",
+    "fields": [
+      [
+        "Point de décision critique",
+        "Évaluer le pli avant l’autorisation de fabrication ; réagir aux fissures et aux fuites en service."
+      ],
+      [
+        "Méthode adaptée aujourd’hui",
+        "Contrôler la géométrie de pliage réalisée, rechercher périodiquement les fissures dans les zones accessibles et évaluer par le calcul les assemblages endommagés."
+      ],
+      [
+        "Constat détectable",
+        "Indications de fissures ou pliage endommageant la tôle. Une indication de fissure ne détermine pas à elle seule la capacité portante résiduelle."
+      ],
+      [
+        "Mesure nécessaire",
+        "Interdire l’accès à la zone dangereuse ; faire définir par des spécialistes compétents la vidange en sécurité et les mesures suivantes. Des boulons plus résistants ne rendent pas leur capacité portante aux pattes endommagées."
+      ],
+      [
+        "Limite",
+        "Zones cachées, revêtements, cycles de charge inconnus et hypothèses de calcul non vérifiées limitent les conclusions. Un contrôle unique ne garantit aucune durée supplémentaire de service."
+      ]
+    ],
+    "position": "before-image-source"
+  },
   "fachbeitrag-transbay-traegerbrueche.html": {
     "title": "Vermeidung des Schadens",
     "introHtml": "Für ein vergleichbares Detail ergibt sich aus der Untersuchung und den Fachquellen der folgende heutige Prüf- und Entscheidungsansatz. Er ist eine redaktionelle Ableitung, kein Nachweis einer garantiert möglichen historischen Verhinderung.",
