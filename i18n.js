@@ -44,6 +44,13 @@ try {
   document.documentElement.lang = language;
   applyMessages(messages);
   sortArticleRegisters(language);
+  if (language === 'es') {
+    for (const link of document.querySelectorAll('.application-card-link')) {
+      const url = new URL(link.href);
+      url.searchParams.set('lang', language);
+      link.href = url.href;
+    }
+  }
   document.documentElement.dataset.i18nStatus = 'ready';
 } catch {
   document.documentElement.lang = 'de';
