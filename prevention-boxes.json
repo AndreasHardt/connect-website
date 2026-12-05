@@ -565,5 +565,194 @@
     ],
     "position": "before-image-source",
     "afterHtml": "<p>Références méthodologiques : <a href=\"https://www.tjpa.org/files/2020/04/LPC-Final-Report-without-Appendices-Root-Cause-assessment-of-Girders-4MB.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">LPI, périmètre de l'investigation, p. 9–10</a>, <a href=\"https://www.twi-global.com/what-we-do/services-and-support/asset-management/bespoke-mechanical-testing/fracture-toughness-testing\" target=\"_blank\" rel=\"noopener noreferrer\">TWI : essais de ténacité à la rupture</a>.</p>"
+  },
+  "fachbeitrag-hyatt-kleine-aenderung-es.html": {
+    "title": "Prevención del daño",
+    "introHtml": "Un análisis actual del cálculo de la unión modificada, por ejemplo con <a href=\"https://www.ideastatica.com/de/steel/connection-design\" target=\"_blank\" rel=\"noopener noreferrer\">IDEA StatiCa Connection</a>, habría podido poner claramente de manifiesto la trayectoria de carga modificada, la elevada solicitación local de la viga cajón y la insuficiente capacidad resistente, siempre que la geometría y las cargas se hubieran introducido correctamente. Lo decisivo habría sido después no autorizar la modificación.<br><br>Debe tenerse en cuenta una limitación importante: según la investigación del NIST, la unión original tampoco alcanzaba el nivel de seguridad exigido. Por tanto, una revisión independiente no habría debido limitarse a rechazar la solución modificada. También habría debido exigir una comprobación completa de la capacidad resistente del detalle original o un nuevo diseño de la unión.",
+    "fields": [
+      [
+        "Punto crítico de decisión",
+        "Autorización del detalle de unión modificado."
+      ],
+      [
+        "Método actual adecuado",
+        "Análisis no lineal de la unión realmente prevista, por ejemplo con <a href=\"https://www.ideastatica.com/de/steel/connection-design\" target=\"_blank\" rel=\"noopener noreferrer\">IDEA StatiCa Connection</a>, y revisión estructural independiente de la modificación."
+      ],
+      [
+        "Indicio detectable",
+        "Trayectoria de carga modificada, mayores solicitaciones locales de flexión y cortante en la viga cajón y ausencia de reserva resistente en la unión."
+      ],
+      [
+        "Medida necesaria",
+        "No autorizar la modificación; recalcular por completo y adaptar el diseño de la unión. También debe comprobarse de forma independiente la unión original."
+      ],
+      [
+        "Límite",
+        "El cálculo solo protege si se modelizan completa y correctamente el detalle real de ejecución, las cargas, excentricidades, contactos y elementos de unión. El software no sustituye la revisión competente ni la autorización responsable."
+      ]
+    ],
+    "sourceItems": [
+      "IDEA StatiCa: <a href=\"https://www.ideastatica.com/de/support-center/allgemeine-einleitung\" target=\"_blank\" rel=\"noopener noreferrer\">Introducción general al método de elementos finitos basado en componentes (CBFEM)</a>.",
+      "IDEA StatiCa: <a href=\"https://www.ideastatica.com/support-center/strength-analysis\" target=\"_blank\" rel=\"noopener noreferrer\">Strength analysis of steel joints</a>."
+    ]
+  },
+  "fachbeitrag-qa-dokumentation-herstellung-es.html": {
+    "title": "Prevención del daño",
+    "introHtml": "Una comprobación actual de la conformidad vinculada al componente habría relacionado, antes del montaje, los planos de diseño, los requisitos de fabricación, las especificaciones de procedimiento de soldeo, las cualificaciones del personal, la planificación de las inspecciones y los ensayos y los informes correspondientes con la viga GT1 realmente suministrada. Una coordinación de soldeo independiente debería haber comprobado además que las inspecciones visuales y los ensayos por ultrasonidos previstos se asignaran inequívocamente a las soldaduras a tope portantes y que los resultados confirmaran la ejecución real. Lo decisivo habría sido no autorizar el montaje de la viga sin una confirmación escrita de conformidad.",
+    "fields": [
+      [
+        "Punto crítico de decisión",
+        "Recepción y autorización de montaje de la viga GT1 importada."
+      ],
+      [
+        "Método actual adecuado",
+        "Revisión independiente del aseguramiento de la calidad del soldeo, vinculada al componente y con trazabilidad completa, junto con inspecciones visuales y ensayos por ultrasonidos específicos de las uniones soldadas portantes."
+      ],
+      [
+        "Indicio detectable",
+        "Ausencia de correspondencia, o correspondencia insuficientemente demostrada, entre planos, requisitos de fabricación, WPS, cualificaciones de los soldadores, alcance de las inspecciones y los ensayos, informes y ejecución real."
+      ],
+      [
+        "Medida necesaria",
+        "Inmovilizar la viga y suspender su montaje; verificar por completo la ejecución real, evaluar las desviaciones con personal competente y reparar o sustituir la viga, o autorizarla solo después de disponer de una demostración escrita."
+      ],
+      [
+        "Límite",
+        "Un expediente completo y las comprobaciones por muestreo solo demuestran la ejecución real si el componente, la identidad de la soldadura y el alcance de las inspecciones y los ensayos son inequívocamente trazables. Los ensayos no destructivos también tienen límites de detección que dependen del método y de la accesibilidad."
+      ]
+    ]
+  },
+  "fachbeitrag-tretten-blockscheren-es.html": {
+    "title": "Prevención del daño",
+    "introHtml": "La posibilidad decisiva de prevención existía, como muy tarde, en 2016. Después del derrumbe del puente de Perkolo, Tretten se recalculó frente al desgarro por bloque conforme a las reglas más recientes. Se detectaron sobresolicitaciones graves y se recomendó un refuerzo. Una revisión independiente y un proceso de decisión obligatorio basado en el riesgo deberían haber conducido directamente al cierre, a restricciones de tráfico o a un refuerzo. Nuevas inspecciones visuales no podían sustituir la comprobación de cálculo que faltaba.",
+    "fields": [
+      [
+        "Punto crítico de decisión",
+        "Evaluación y tratamiento del recálculo de 2016."
+      ],
+      [
+        "Método actual adecuado",
+        "Recálculo de las uniones madera-acero frente al desgarro por bloque conforme a la normativa actual, revisión estructural independiente y evaluación complementaria de fatiga y robustez."
+      ],
+      [
+        "Indicio detectable",
+        "Sobresolicitación grave de varias uniones, ausencia de reserva resistente de cálculo, escasa robustez y estado de fatiga insuficientemente conocido."
+      ],
+      [
+        "Medida necesaria",
+        "Cerrar inmediatamente el puente o restringir el tráfico, reforzar las uniones y permitir de nuevo el uso normal solo después de disponer de una comprobación sólida."
+      ],
+      [
+        "Límite",
+        "Un recálculo muestra la falta de reserva, pero no determina automáticamente el daño real por fatiga ni la capacidad resistente residual. Hasta aclararla, esa incertidumbre exige medidas conservadoras de explotación."
+      ]
+    ]
+  },
+  "fachbeitrag-morandi-bruecke-bestandsmanagement-es.html": {
+    "title": "Prevención del daño",
+    "introHtml": "Una evaluación actual del estado basada en el riesgo habría tratado como un problema de seguridad de todo el sistema los graves daños de los tirantes comparables de la pila 11 y el estado todavía desconocido de los aceros de pretensado ocultos de las pilas 9 y 10. Unas aperturas específicas en la zona crítica del anclaje superior, una combinación de métodos de inspección validada para el daño esperado, una evaluación conservadora de la capacidad resistente residual y una revisión independiente habrían puesto de manifiesto la incertidumbre restante. Mientras no pudiera determinarse de forma sólida la sección eficaz de acero, la continuidad del uso sin restricciones no debería haberse justificado únicamente mediante mediciones repetidas o monitorización.",
+    "fields": [
+      [
+        "Punto crítico de decisión",
+        "Aplicación de los hallazgos de la pila 11 a los tirantes comparables de las pilas 9 y 10, y decisión sobre la continuidad del servicio hasta el refuerzo previsto."
+      ],
+      [
+        "Método actual adecuado",
+        "Aperturas directas y tomas de muestras específicas en las zonas críticas, ensayos no destructivos validados, evaluación conservadora de la sección residual y de la capacidad resistente, y valoración global independiente basada en el riesgo."
+      ],
+      [
+        "Indicio detectable",
+        "La sección real de acero resistente del tirante crítico no se conocía suficientemente; los huecos, la inyección incompleta y la corrosión debían considerarse una posible debilidad sistemática."
+      ],
+      [
+        "Medida necesaria",
+        "Restringir el uso o cerrar la estructura hasta aclarar directamente su estado o controlar la situación mediante aseguramiento temporal, refuerzo o sustitución."
+      ],
+      [
+        "Límite",
+        "La pérdida local oculta de sección de aceros de pretensado individuales puede pasar inadvertida pese a la monitorización y los ensayos no destructivos. Si el método no puede cuantificar de forma fiable el daño buscado, son necesarias aperturas directas o medidas conservadoras de aseguramiento."
+      ]
+    ]
+  },
+  "fachbeitrag-alexander-kielland-ermuedung-es.html": {
+    "title": "Prevención del daño",
+    "introHtml": "Una evaluación actual de fatiga habría podido identificar el soporte del hidrófono como una entalla crítica. Lo decisivo habría sido aplicar la medida derivada de esa evaluación.",
+    "fields": [
+      [
+        "Punto crítico de decisión",
+        "Autorización del soporte del hidrófono y definición del programa de inspección."
+      ],
+      [
+        "Método actual adecuado",
+        "<a href=\"https://www.havtil.no/en/explore-technical-subjects2/technical-competence/features/2026/safe-structures-and-robust-material-choices/\" target=\"_blank\" rel=\"noopener noreferrer\">Análisis de fatiga</a> específico del detalle, inspección de soldaduras cualificada y planificación de inspecciones basada en el riesgo."
+      ],
+      [
+        "Indicio detectable",
+        "Vida a fatiga insuficiente, formación de grietas o ejecución de soldeo inaceptable."
+      ],
+      [
+        "Medida necesaria",
+        "Modificar el detalle, reparar la unión, inspeccionar uniones comparables y restringir el servicio si fuera necesario."
+      ],
+      [
+        "Límite",
+        "El cálculo y la inspección solo protegen si personal competente evalúa datos completos y se ejecutan las medidas."
+      ]
+    ]
+  },
+  "fachbeitrag-silokonus-abkantung-es.html": {
+    "title": "Prevención del daño",
+    "introHtml": "Una inspección adecuada habría podido detectar grietas antes del fallo. Lo decisivo habría sido deducir a tiempo una medida segura a partir del hallazgo.",
+    "fields": [
+      [
+        "Punto crítico de decisión",
+        "Evaluar el plegado antes de autorizar la fabricación; durante el servicio, reaccionar ante grietas y fugas."
+      ],
+      [
+        "Método actual adecuado",
+        "Comprobar la geometría de plegado ejecutada, inspeccionar periódicamente las zonas accesibles en busca de grietas y evaluar mediante cálculo las uniones dañadas."
+      ],
+      [
+        "Indicio detectable",
+        "Indicaciones de grietas o un plegado que haya causado daño. Una indicación de grieta, por sí sola, no determina la capacidad resistente residual."
+      ],
+      [
+        "Medida necesaria",
+        "Acordonar la zona de peligro; definir con personal competente la descarga segura y las medidas posteriores. Unos tornillos más resistentes no devuelven la capacidad resistente a las pletinas dañadas."
+      ],
+      [
+        "Límite",
+        "Las zonas ocultas, los recubrimientos, los ciclos de carga desconocidos y las hipótesis de cálculo no aseguradas limitan las conclusiones. Una inspección aislada no garantiza una vida útil adicional."
+      ]
+    ],
+    "position": "before-image-source"
+  },
+  "fachbeitrag-transbay-traegerbrueche-es.html": {
+    "title": "Prevención del daño",
+    "introHtml": "De la investigación y de las fuentes técnicas se deduce el siguiente enfoque actual de inspección y decisión para un detalle comparable. Se trata de una conclusión editorial, no de una demostración de que históricamente se hubiera podido garantizar la prevención.",
+    "fields": [
+      [
+        "Punto crítico de decisión",
+        "Autorización del detalle del recorte y de la soldadura, y autorización del componente fabricado antes de su colocación."
+      ],
+      [
+        "Método actual adecuado",
+        "Revisión conjunta del detalle y de la fabricación; inspección cualificada de grietas superficiales en las caras cortadas accesibles, ensayos de materiales adecuados y, si procede, evaluación mediante mecánica de la fractura. El informe de investigación documenta, entre otros métodos, ensayos por partículas magnéticas fluorescentes; su incorporación a un plan de inspección de fabricación debe cualificarse por separado."
+      ],
+      [
+        "Indicio detectable",
+        "Indicaciones de grietas detectables, configuración desfavorable del detalle o datos de material insuficientes para la evaluación. El hallazgo debe valorarse según su ubicación y extensión."
+      ],
+      [
+        "Medida necesaria",
+        "Suspender la autorización ante un hallazgo crítico sin aclarar. Corregir adecuadamente el detalle o la fabricación, completar las comprobaciones necesarias y verificar la eficacia de la medida."
+      ],
+      [
+        "Límite",
+        "La accesibilidad, el estado superficial y el límite de detección limitan la inspección de grietas. Los cálculos dependen de las hipótesis de grieta, las cargas, las tensiones residuales y los datos del material. Persiste una incertidumbre residual; los métodos y el software no sustituyen la evaluación competente ni la decisión ejecutada."
+      ]
+    ],
+    "position": "before-image-source",
+    "afterHtml": "<p>Referencia de los métodos: <a href=\"https://www.tjpa.org/files/2020/04/LPC-Final-Report-without-Appendices-Root-Cause-assessment-of-Girders-4MB.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">LPI, alcance de la investigación, pp. 9–10</a>, <a href=\"https://www.twi-global.com/what-we-do/services-and-support/asset-management/bespoke-mechanical-testing/fracture-toughness-testing\" target=\"_blank\" rel=\"noopener noreferrer\">TWI: ensayos de tenacidad a la fractura</a>.</p>"
   }
 }

@@ -1,4 +1,5 @@
 const supportedLanguages = ['de', 'en', 'fr'];
+supportedLanguages.push('es');
 
 function requestedLanguage() {
   const parameter = new URLSearchParams(window.location.search).get('lang')?.toLowerCase();
@@ -42,9 +43,19 @@ try {
   const messages = await response.json();
   document.documentElement.lang = language;
   applyMessages(messages);
+  sortArticleRegisters(language);
   document.documentElement.dataset.i18nStatus = 'ready';
 } catch {
   document.documentElement.lang = 'de';
   document.documentElement.dataset.i18nStatus = 'fallback';
   markActiveLanguage('de');
+}
+
+function sortArticleRegisters(language) {
+  const collator = new Intl.Collator(language, { sensitivity: 'base' });
+  for (const list of document.querySelectorAll('.article-index-list')) {
+    const rows = [...list.children].filter(row => row.classList.contains('article-index-item'));
+    rows.sort((a, b) => collator.compare(a.querySelector('.article-index-value').textContent, b.querySelector('.article-index-value').textContent));
+    list.append(...rows);
+  }
 }

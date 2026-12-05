@@ -2,51 +2,61 @@
   "connect-de-hyatt-lastpfad-001": {
     "de": "fachbeitrag-hyatt-kleine-aenderung.html",
     "en": "fachbeitrag-hyatt-kleine-aenderung-en.html",
-    "fr": "fachbeitrag-hyatt-kleine-aenderung-fr.html"
+    "fr": "fachbeitrag-hyatt-kleine-aenderung-fr.html",
+    "es": "fachbeitrag-hyatt-kleine-aenderung-es.html"
   },
   "connect-de-kew-qa-001": {
     "de": "fachbeitrag-qa-dokumentation-herstellung.html",
     "en": "fachbeitrag-qa-dokumentation-herstellung-en.html",
-    "fr": "fachbeitrag-qa-dokumentation-herstellung-fr.html"
+    "fr": "fachbeitrag-qa-dokumentation-herstellung-fr.html",
+    "es": "fachbeitrag-qa-dokumentation-herstellung-es.html"
   },
   "connect-sf-2022-tretten-bridge": {
     "de": "fachbeitrag-tretten-blockscheren.html",
     "en": "fachbeitrag-tretten-blockscheren-en.html",
-    "fr": "fachbeitrag-tretten-blockscheren-fr.html"
+    "fr": "fachbeitrag-tretten-blockscheren-fr.html",
+    "es": "fachbeitrag-tretten-blockscheren-es.html"
   },
   "connect-sf-2018-morandi-polcevera": {
     "de": "fachbeitrag-morandi-bruecke-bestandsmanagement.html",
     "en": "fachbeitrag-morandi-bruecke-bestandsmanagement-en.html",
-    "fr": "fachbeitrag-morandi-bruecke-bestandsmanagement-fr.html"
+    "fr": "fachbeitrag-morandi-bruecke-bestandsmanagement-fr.html",
+    "es": "fachbeitrag-morandi-bruecke-bestandsmanagement-es.html"
   },
   "connect-wf-1980-alexander-kielland": {
     "de": "fachbeitrag-alexander-kielland-ermuedung.html",
     "en": "fachbeitrag-alexander-kielland-ermuedung-en.html",
-    "fr": "fachbeitrag-alexander-kielland-ermuedung-fr.html"
+    "fr": "fachbeitrag-alexander-kielland-ermuedung-fr.html",
+    "es": "fachbeitrag-alexander-kielland-ermuedung-es.html"
   },
   "CONNECT-WISSEN-2026-01-KRANBAHN-STABILITAET": {
     "de": "fachwissen-kranbahntraeger-biegedrillknicken.html",
     "en": "fachwissen-kranbahntraeger-biegedrillknicken-en.html",
-    "fr": "fachwissen-kranbahntraeger-biegedrillknicken-fr.html"
+    "fr": "fachwissen-kranbahntraeger-biegedrillknicken-fr.html",
+    "es": "fachwissen-kranbahntraeger-biegedrillknicken-es.html"
   },
   "connect-vorschlag-2017-bolted-silo-cone": {
     "de": "fachbeitrag-silokonus-abkantung.html",
     "en": "fachbeitrag-silokonus-abkantung-en.html",
-    "fr": "fachbeitrag-silokonus-abkantung-fr.html"
+    "fr": "fachbeitrag-silokonus-abkantung-fr.html",
+    "es": "fachbeitrag-silokonus-abkantung-es.html"
   },
   "CONNECT-FA-20260917-NAHTPLANUNG": {
     "de": "fachwissen-schweissnaehte-planen.html",
     "en": "fachwissen-schweissnaehte-planen-en.html",
-    "fr": "fachwissen-schweissnaehte-planen-fr.html"
+    "fr": "fachwissen-schweissnaehte-planen-fr.html",
+    "es": "fachwissen-schweissnaehte-planen-es.html"
   },
   "connect-vorschlag-2018-transbay-girders": {
     "de": "fachbeitrag-transbay-traegerbrueche.html",
     "en": "fachbeitrag-transbay-traegerbrueche-en.html",
-    "fr": "fachbeitrag-transbay-traegerbrueche-fr.html"
+    "fr": "fachbeitrag-transbay-traegerbrueche-fr.html",
+    "es": "fachbeitrag-transbay-traegerbrueche-es.html"
   },
   "CONNECT-WISSEN-2026-SCHWEISSNAHTLEHREN": {
     "de": "fachwissen-schweissnahtlehren.html",
     "en": "fachwissen-schweissnahtlehren-en.html",
-    "fr": "fachwissen-schweissnahtlehren-fr.html"
+    "fr": "fachwissen-schweissnahtlehren-fr.html",
+    "es": "fachwissen-schweissnahtlehren-es.html"
   }
 }
