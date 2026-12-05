@@ -37,7 +37,7 @@ markActiveLanguage(language);
 
 try {
   const catalogUrl = new URL(`./i18n/${language}.json`, import.meta.url);
-  const response = await fetch(catalogUrl, { credentials: 'same-origin' });
+  const response = await fetch(catalogUrl, { credentials: 'same-origin', cache: 'no-cache' });
   if (!response.ok) throw new Error(`Sprachkatalog konnte nicht geladen werden: ${response.status}`);
   const messages = await response.json();
   document.documentElement.lang = language;
