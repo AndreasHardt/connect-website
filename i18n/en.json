@@ -101,9 +101,9 @@
   "silo.title": "Silo hopper: How cracks at a fold caused the connection to fail",
   "silo.description": "A grain silo lost its conical bottom. Around 600 tonnes of wheat escaped. The bolts had been overloaded after the sheet-metal tabs through which they supported the hopper had failed.",
   "articlesIndex.silo": "Silo hopper – folded tabs",
-  "articlesIndex.siloCity": "Not published",
-  "articlesIndex.siloCountry": "Not published",
-  "articlesIndex.siloCollapseDate": "Not published",
+  "articlesIndex.siloCity": "Not specified",
+  "articlesIndex.siloCountry": "Not specified",
+  "articlesIndex.siloCollapseDate": "Not specified",
   "articlesIndex.siloArea": "Bolting technology",
   "articlesIndex.siloPublicationDate": "04.12.2026",
   "weldPlanning.href": "./fachwissen-schweissnaehte-planen-en.html",
@@ -120,5 +120,11 @@
   "articlesIndex.transbayCountry": "USA",
   "articlesIndex.transbayCollapseDate": "25 September 2018 (discovery)",
   "articlesIndex.transbayArea": "Welding technology",
-  "articlesIndex.transbayPublicationDate": "17.09.2026"
+  "articlesIndex.transbayPublicationDate": "17.09.2026",
+  "weldGauges.href": "./fachwissen-schweissnahtlehren-en.html",
+  "weldGauges.title": "Selecting and checking weld gauges correctly",
+  "weldGauges.description": "Depending on the inspection task, assessing weld geometry requires the throat thickness a, both leg lengths, depressions and misalignment. When selecting a gauge, these measurement functions, access to the measurement locations and the requirements for the measuring equipment must be considered.",
+  "articlesIndex.weldGauges": "Selecting and checking weld gauges correctly",
+  "articlesIndex.weldGaugesArea": "Welding technology",
+  "articlesIndex.weldGaugesPublicationDate": "05.12.2026"
 }

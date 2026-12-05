@@ -101,9 +101,9 @@
   "silo.title": "Silokonus: Wie Risse in der Abkantung zum Anschlussversagen führten",
   "silo.description": "Ein Getreidesilo verlor seinen konischen Boden. Rund 600 Tonnen Weizen liefen aus. Die Schrauben waren überlastet worden – nachdem die Blechlaschen versagt hatten, an denen sie den Boden hielten.",
   "articlesIndex.silo": "Silokonus – Biegelaschen",
-  "articlesIndex.siloCity": "Nicht veröffentlicht",
-  "articlesIndex.siloCountry": "Nicht veröffentlicht",
-  "articlesIndex.siloCollapseDate": "Nicht veröffentlicht",
+  "articlesIndex.siloCity": "Nicht angegeben",
+  "articlesIndex.siloCountry": "Nicht angegeben",
+  "articlesIndex.siloCollapseDate": "Nicht angegeben",
   "articlesIndex.siloArea": "Schraubtechnik",
   "articlesIndex.siloPublicationDate": "04.12.2026",
   "weldPlanning.href": "./fachwissen-schweissnaehte-planen.html",
@@ -120,5 +120,11 @@
   "articlesIndex.transbayCountry": "USA",
   "articlesIndex.transbayCollapseDate": "25.09.2018 (Entdeckung)",
   "articlesIndex.transbayArea": "Schweißtechnik",
-  "articlesIndex.transbayPublicationDate": "17.09.2026"
+  "articlesIndex.transbayPublicationDate": "17.09.2026",
+  "weldGauges.href": "./fachwissen-schweissnahtlehren.html",
+  "weldGauges.title": "Schweißnahtlehren richtig auswählen und prüfen",
+  "weldGauges.description": "Für die geometrische Bewertung einer Schweißnaht werden je nach Prüfaufgabe das a-Maß, beide Schenkellängen, Vertiefungen und Kantenversatz benötigt. Bei der Auswahl der Lehre sind diese Messfunktionen, die zugänglichen Messstellen und die Anforderungen an das Prüfmittel zu berücksichtigen.",
+  "articlesIndex.weldGauges": "Schweißnahtlehren richtig auswählen und prüfen",
+  "articlesIndex.weldGaugesArea": "Schweißtechnik",
+  "articlesIndex.weldGaugesPublicationDate": "05.12.2026"
 }

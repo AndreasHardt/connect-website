@@ -101,9 +101,9 @@
   "silo.title": "Trémie de silo : comment des fissures dans le pli ont provoqué la rupture de l’assemblage",
   "silo.description": "Un silo à céréales a perdu son fond conique. Environ 600 tonnes de blé se sont échappées. Les boulons ont été surchargés après la rupture des pattes en tôle par lesquelles ils retenaient la trémie.",
   "articlesIndex.silo": "Trémie de silo – pattes pliées",
-  "articlesIndex.siloCity": "Non publié",
-  "articlesIndex.siloCountry": "Non publié",
-  "articlesIndex.siloCollapseDate": "Non publié",
+  "articlesIndex.siloCity": "Non précisé",
+  "articlesIndex.siloCountry": "Non précisé",
+  "articlesIndex.siloCollapseDate": "Non précisé",
   "articlesIndex.siloArea": "Assemblages boulonnés",
   "articlesIndex.siloPublicationDate": "04.12.2026",
   "weldPlanning.href": "./fachwissen-schweissnaehte-planen-fr.html",
@@ -120,5 +120,11 @@
   "articlesIndex.transbayCountry": "États-Unis",
   "articlesIndex.transbayCollapseDate": "25 septembre 2018 (découverte)",
   "articlesIndex.transbayArea": "Techniques de soudage",
-  "articlesIndex.transbayPublicationDate": "17.09.2026"
+  "articlesIndex.transbayPublicationDate": "17.09.2026",
+  "weldGauges.href": "./fachwissen-schweissnahtlehren-fr.html",
+  "weldGauges.title": "Bien choisir et vérifier les jauges de soudure",
+  "weldGauges.description": "Selon le contrôle à effectuer, l'évaluation géométrique d'une soudure nécessite de connaître la gorge a, les deux longueurs des côtés, les creux et le désalignement des bords. Pour choisir une jauge, il faut tenir compte de ces fonctions de mesure, de l'accès aux points de mesure et des exigences applicables à l'instrument.",
+  "articlesIndex.weldGauges": "Bien choisir et vérifier les jauges de soudure",
+  "articlesIndex.weldGaugesArea": "Techniques de soudage",
+  "articlesIndex.weldGaugesPublicationDate": "05.12.2026"
 }
