@@ -126,5 +126,14 @@
   "weldGauges.description": "Selon le contrôle à effectuer, l'évaluation géométrique d'une soudure nécessite de connaître la gorge a, les deux longueurs des côtés, les creux et le désalignement des bords. Pour choisir une jauge, il faut tenir compte de ces fonctions de mesure, de l'accès aux points de mesure et des exigences applicables à l'instrument.",
   "articlesIndex.weldGauges": "Bien choisir et vérifier les jauges de soudure",
   "articlesIndex.weldGaugesArea": "Techniques de soudage",
-  "articlesIndex.weldGaugesPublicationDate": "05.12.2026"
+  "articlesIndex.weldGaugesPublicationDate": "05.12.2026",
+  "peterhead.href": "./fachbeitrag-peterhead-tankstoss-fr.html",
+  "peterhead.title": "Peterhead : un seul millimètre d'acier restait au joint boulonné du réservoir",
+  "peterhead.description": "Un réservoir de produits chimiques s'est déchiré peu après son remplissage complet. L'enquête a conduit à un joint de tôles fortement aminci – et à un constat de corrosion remontant à dix ans.",
+  "articlesIndex.peterhead": "Peterhead – joint boulonné de réservoir",
+  "articlesIndex.peterheadCity": "Peterhead",
+  "articlesIndex.peterheadCountry": "Royaume-Uni",
+  "articlesIndex.peterheadCollapseDate": "21.06.2023",
+  "articlesIndex.peterheadArea": "Assemblages boulonnés",
+  "articlesIndex.peterheadPublicationDate": "12.12.2026"
 }

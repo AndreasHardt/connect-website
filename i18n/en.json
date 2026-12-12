@@ -126,5 +126,14 @@
   "weldGauges.description": "Depending on the inspection task, assessing weld geometry requires the throat thickness a, both leg lengths, depressions and misalignment. When selecting a gauge, these measurement functions, access to the measurement locations and the requirements for the measuring equipment must be considered.",
   "articlesIndex.weldGauges": "Selecting and checking weld gauges correctly",
   "articlesIndex.weldGaugesArea": "Welding technology",
-  "articlesIndex.weldGaugesPublicationDate": "05.12.2026"
+  "articlesIndex.weldGaugesPublicationDate": "05.12.2026",
+  "peterhead.href": "./fachbeitrag-peterhead-tankstoss-en.html",
+  "peterhead.title": "Peterhead: Just one millimetre of steel left at a bolted tank joint",
+  "peterhead.description": "A chemical tank ruptured shortly after being filled to capacity. The investigation led to a severely thinned plate joint – and to corrosion findings dating back ten years.",
+  "articlesIndex.peterhead": "Peterhead – bolted tank joint",
+  "articlesIndex.peterheadCity": "Peterhead",
+  "articlesIndex.peterheadCountry": "United Kingdom",
+  "articlesIndex.peterheadCollapseDate": "21.06.2023",
+  "articlesIndex.peterheadArea": "Bolting technology",
+  "articlesIndex.peterheadPublicationDate": "12.12.2026"
 }

@@ -126,5 +126,14 @@
   "weldGauges.description": "Für die geometrische Bewertung einer Schweißnaht werden je nach Prüfaufgabe das a-Maß, beide Schenkellängen, Vertiefungen und Kantenversatz benötigt. Bei der Auswahl der Lehre sind diese Messfunktionen, die zugänglichen Messstellen und die Anforderungen an das Prüfmittel zu berücksichtigen.",
   "articlesIndex.weldGauges": "Schweißnahtlehren richtig auswählen und prüfen",
   "articlesIndex.weldGaugesArea": "Schweißtechnik",
-  "articlesIndex.weldGaugesPublicationDate": "05.12.2026"
+  "articlesIndex.weldGaugesPublicationDate": "05.12.2026",
+  "peterhead.href": "./fachbeitrag-peterhead-tankstoss.html",
+  "peterhead.title": "Peterhead: Nur noch ein Millimeter Stahl am geschraubten Tankstoß",
+  "peterhead.description": "Ein Chemikalientank riss kurz nach der Vollbefüllung auf. Die Untersuchung führte zu einem stark ausgedünnten Blechstoß – und zu einem Korrosionsbefund, der zehn Jahre zurücklag.",
+  "articlesIndex.peterhead": "Peterhead – geschraubter Tankstoß",
+  "articlesIndex.peterheadCity": "Peterhead",
+  "articlesIndex.peterheadCountry": "Vereinigtes Königreich",
+  "articlesIndex.peterheadCollapseDate": "21.06.2023",
+  "articlesIndex.peterheadArea": "Schraubtechnik",
+  "articlesIndex.peterheadPublicationDate": "12.12.2026"
 }

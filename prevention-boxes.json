@@ -754,5 +754,86 @@
     ],
     "position": "before-image-source",
     "afterHtml": "<p>Referencia de los métodos: <a href=\"https://www.tjpa.org/files/2020/04/LPC-Final-Report-without-Appendices-Root-Cause-assessment-of-Girders-4MB.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">LPI, alcance de la investigación, pp. 9–10</a>, <a href=\"https://www.twi-global.com/what-we-do/services-and-support/asset-management/bespoke-mechanical-testing/fracture-toughness-testing\" target=\"_blank\" rel=\"noopener noreferrer\">TWI: ensayos de tenacidad a la fractura</a>.</p>"
+  },
+  "fachbeitrag-peterhead-tankstoss.html": {
+    "title": "Vermeidung des Schadens",
+    "introHtml": "Der bekannte Korrosionsbefund bot einen Ansatzpunkt für eine Zustandsbewertung vor dem Versagen. Geeignete Messungen hätten die Ausdünnung sichtbar machen können. Wirksam geworden wäre das Ergebnis durch eine daraus abgeleitete und umgesetzte Betriebsentscheidung.",
+    "position": "before-sources",
+    "fields": [
+      [
+        "Kritischer Entscheidungspunkt",
+        "Nach dem Korrosionsbefund von 2013 war zu klären, unter welchen Bedingungen der Tank weiterbetrieben werden konnte."
+      ],
+      [
+        "Geeignete heutige Methode",
+        "Dokumentierte Sichtprüfung und geeignete Ultraschall-Wanddickenmessung mit schadensangepasstem Raster; gesonderte Untersuchung der Anschlussbereiche. Anschließend Resttragfähigkeit für tatsächliches Medium, Füllhöhe und Stoßgeometrie bewerten."
+      ],
+      [
+        "Erkennbarer Befund",
+        "Stärke und Ausdehnung des Materialverlusts sowie kritisch ausgedünnte Anschlussbereiche hätten erfasst werden können."
+      ],
+      [
+        "Erforderliche Maßnahme",
+        "Ohne ausreichenden Tragfähigkeitsnachweis keine weitere Befüllung freigeben. Instandsetzung, Ersatz oder eine nachgewiesene Betriebsbegrenzung festlegen und umsetzen."
+      ],
+      [
+        "Grenze",
+        "Einzelne Messpunkte können örtliche Schäden übersehen. Verdeckte Bereiche, Messunsicherheit und fehlende Bauteildaten begrenzen den Nachweis. Das Messgerät allein bestätigt keine ausreichende Tragfähigkeit."
+      ]
+    ]
+  },
+  "fachbeitrag-peterhead-tankstoss-en.html": {
+    "title": "Preventing the failure",
+    "introHtml": "The known corrosion findings provided a starting point for assessing the tank's condition before failure. Suitable measurements could have revealed the thinning. The findings would have become effective through an operating decision derived from them and put into practice.",
+    "position": "before-sources",
+    "fields": [
+      [
+        "Critical decision point",
+        "Following the corrosion findings in 2013, it was necessary to establish under what conditions the tank could remain in service."
+      ],
+      [
+        "Suitable method today",
+        "Documented visual inspection and suitable ultrasonic thickness measurement using a grid adapted to the damage; separate examination of the connection areas. Then assess the remaining load-bearing capacity for the actual liquid, fill height and joint geometry."
+      ],
+      [
+        "Detectable finding",
+        "The severity and extent of material loss, as well as critically thinned connection areas, could have been identified."
+      ],
+      [
+        "Required action",
+        "Do not authorise further filling without adequate evidence of load-bearing capacity. Specify and implement repair, replacement or a substantiated operating restriction."
+      ],
+      [
+        "Limitation",
+        "Individual measurement points can miss local damage. Concealed areas, measurement uncertainty and missing component data limit the assessment. The measuring instrument alone does not confirm adequate load-bearing capacity."
+      ]
+    ]
+  },
+  "fachbeitrag-peterhead-tankstoss-fr.html": {
+    "title": "Prévention du dommage",
+    "introHtml": "Le constat de corrosion connu offrait un point de départ pour évaluer l'état du réservoir avant la défaillance. Des mesures adaptées auraient pu rendre visible l'amincissement. Leur résultat aurait produit un effet par une décision d'exploitation qui en aurait été déduite puis effectivement mise en œuvre.",
+    "position": "before-sources",
+    "fields": [
+      [
+        "Décision critique",
+        "Après le constat de corrosion de 2013, il fallait déterminer sous quelles conditions le réservoir pouvait rester en service."
+      ],
+      [
+        "Méthode actuelle adaptée",
+        "Contrôle visuel documenté et mesure d'épaisseur par ultrasons adaptée, avec un maillage tenant compte du dommage ; examen distinct des zones d'assemblage. Évaluer ensuite la capacité portante résiduelle pour le liquide réellement stocké, la hauteur de remplissage et la géométrie du joint."
+      ],
+      [
+        "Constat détectable",
+        "L'importance et l'étendue de la perte de matière ainsi que les zones d'assemblage présentant un amincissement critique auraient pu être relevées."
+      ],
+      [
+        "Mesure nécessaire",
+        "Ne pas autoriser de nouveau remplissage sans justification suffisante de la capacité portante. Définir et mettre en œuvre une réparation, un remplacement ou une limitation d'exploitation justifiée."
+      ],
+      [
+        "Limite",
+        "Des points de mesure isolés peuvent manquer des dommages locaux. Les zones cachées, l'incertitude de mesure et les données manquantes sur les composants limitent la justification. L'appareil de mesure ne confirme pas à lui seul une capacité portante suffisante."
+      ]
+    ]
   }
 }
